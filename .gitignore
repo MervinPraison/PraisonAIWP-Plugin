@@ -1,51 +1,27 @@
-# IDE, OS, and local configuration files
+# OS & IDE
+.DS_Store
+Thumbs.db
 .vscode/
 .idea/
-.DS_Store
-Thumbs.db
-wp-config.php
-.env
 
-# Log files
-*.log
-/vendor/
-composer.lock
-composer.phar
-
-# PHPUnit
-/phpunit.phar
-/phpunit.xml
-/build/
-/coverage/
-
-# PHPSpec
-/spec/
-/phpspec.yml
-
-# Behat
-/features/bootstrap/
-
-# Laravel
-.env
-/storage/logs/
-/storage/framework/sessions/
-/storage/framework/views/
-/storage/framework/cache/
-/bootstrap/cache/
-
-# Symfony
-/var/
-.env.local
-.env.*.local
-
-# General
-*.log
-*.sql
+# Dependencies & Build Artifacts
+node_modules/
+vendor/
+dist/
+build/
 *.zip
-*.rar
-.DS_Store
-Thumbs.db
+*.log
 
-# Compressed files (for releases)
-*.zip
-*.rar
+# Environment & Local Secrets
+.env
+.env.*
+!.env.example
+
+# Testing & Coverage
+.phpunit.result.cache
+coverage/
+test-results/
+playwright-report/
+
+# SVN
+.svn/
